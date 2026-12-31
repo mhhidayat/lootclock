@@ -1,0 +1,7 @@
+{
+	"key.lootclock.cycle_mode": "Cycle item timer mode",
+	"key.category.lootclock.main": "Loot Clock",
+	"lootclock.mode.warning": "Item timers: about to despawn",
+	"lootclock.mode.always": "Item timers: always",
+	"lootclock.mode.off": "Item timers: off"
+}

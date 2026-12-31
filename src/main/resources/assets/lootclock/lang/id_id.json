@@ -1,0 +1,7 @@
+{
+	"key.lootclock.cycle_mode": "Ganti mode timer item",
+	"key.category.lootclock.main": "Loot Clock",
+	"lootclock.mode.warning": "Timer item: hampir hilang",
+	"lootclock.mode.always": "Timer item: selalu tampil",
+	"lootclock.mode.off": "Timer item: mati"
+}

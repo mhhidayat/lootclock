@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "lootclock",
+	"version": "${version}",
+	"name": "Loot Clock",
+	"description": "See how long dropped items have left before they despawn.",
+	"authors": [
+		"mhhidayat"
+	],
+	"license": "LGPL-3.0-only",
+	"icon": "assets/lootclock/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.lootclock.LootClockClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "lootclock.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

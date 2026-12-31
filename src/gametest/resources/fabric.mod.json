@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "lootclock-test",
+	"version": "1.0.0",
+	"name": "Loot Clock Tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"dev.lootclock.test.LootClockGameTest"
+		]
+	},
+	"depends": {
+		"lootclock": "*"
+	}
+}
